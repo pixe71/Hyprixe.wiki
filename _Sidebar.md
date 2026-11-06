@@ -13,7 +13,7 @@
 
 **Maintenance**
 
-- [Update, verify and restore](Maintenance)
+- [Update, verify and restore](Update,-verify-and-restore)
 - [Troubleshooting](Troubleshooting)
 - [Architecture](Architecture)
 - [Assets and credits](Assets)
