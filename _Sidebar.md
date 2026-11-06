@@ -7,7 +7,7 @@
 
 **Desktop**
 
-- [Dynamic Wallpaper Theming](Dynamic-Theming)
+- [Dynamic Wallpaper Theming](Dynamic-Wallpaper-Theming)
 - [Desktop components](Desktop)
 - [Customization](Customization)
 
