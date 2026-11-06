@@ -1,5 +1,3 @@
-# Update, verify and restore
-
 Run from your checkout as the desktop user. Preserve local edits before pulling.
 
 ## Update
