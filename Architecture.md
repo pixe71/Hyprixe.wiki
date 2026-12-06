@@ -1,5 +1,3 @@
-# Architecture
-
 Hyprixe has one shared desktop Core and two supported platform integrations.
 Debian 13 offers native and VMware installation modes. NixOS 26.05 uses
 Home Manager release-26.05 on `x86_64-linux`. One Hyprixe release covers the
